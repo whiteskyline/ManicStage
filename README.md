@@ -6,6 +6,31 @@ If you are looking for a SonicStage alternative for Mac, a Sony Walkman `OMGAUDI
 
 ManicStage is **not** a general-purpose music player. It is **not** a modern Walkman manager. It is not affiliated with Sony. Its first target is SonicStage-era Sony `OMGAUDIO` Walkman devices that have been verified or can be safely tested with a full backup.
 
+## Device Support Summary
+
+Generation 4 and above are supported:
+
+- Gen 4: NW-A1000, NW-A1200, NW-A3000, NW-A60x
+- Gen 5: NW-E00x
+- Gen 6: NW-S20x
+- Gen 7: NW-E01x, NW-S60x/S70x, NW-S71x, NW-A80x, NW-A91x
+
+Generation 3 support is planned for the next version:
+
+- Gen 3: NW-HD3, NW-HD5, NW-E10x/E2xx/E3xx/E4xx/E5xx
+
+Older devices are not supported:
+
+- Gen 0: NW-MSx, NW-Ex, NW-S4, NW-E8P, NW-MSxx, NW-HD1, NW-HD2
+- Gen 1: NW-Sxx, NW-Exx except NW-E99
+- Gen 2: NW-E99
+
+Notes:
+
+- Gen 0 / Gen 1 use earlier database layouts outside the current `OMGAUDIO` implementation.
+- Gen 2 uses the `ESYS` database layout.
+- Gen 3 uses `OMGAUDIO`, but protected MP3 handling requires device-key support, which is planned for the next version.
+
 ## For people searching for a Walkman sync tool
 
 ManicStage may be useful if you are searching for:
